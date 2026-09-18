@@ -220,6 +220,8 @@ B:        Do j = 1, number
 !
     End If
 !
+    Deallocate ( t )
+!
   End Procedure String_Unique
 !
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
@@ -249,6 +251,8 @@ B:     Do j = 1, number
           t(number) = strings(i)
        End If
     End Do A
+!
+    Deallocate ( t )
 !
   End Procedure String_Unique_Number
 !
